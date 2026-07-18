@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Materi Bilangan Bulat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Quicksand:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="BilBul.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- SEJARAH -->
+      <div class="header-title fade-on-scroll">
+        <h1 class="title-bubbly">SEJARAH</h1>
+      </div>
+      <div class="card fade-on-scroll">
+        <p>
+          Ribuan tahun lalu, manusia hanya menggunakan angka untuk menghitung
+          benda yang terlihat oleh mata, seperti 1 ekor sapi atau 3 buah apel.
+          Saat itu, angka nol dan bilangan negatif belum pernah ada!
+        </p>
+
+        <p>
+          Konsep bilangan negatif pertama kali muncul di Tiongkok Kuno untuk
+          mencatat <strong>utang</strong> menggunakan batang bambu berwarna
+          hitam. Namun, butuh waktu ratusan tahun sampai ilmuwan India bernama
+          <strong>Brahmagupta</strong> merumuskan cara menghitungnya.
+        </p>
+
+        <!-- TEMPAT KOSONG UNTUK GAMBAR -->
+        <div class="image-placeholder float-anim">
+          <!-- Ganti atribut src dengan link/nama file gambar Anda nantinya -->
+          <img
+            src="Brahmagupta.png"
+            alt="Masukkan Gambar Brahmagupta Di Sini"
+          />
+        </div>
+
+        <p>
+          Uniknya, masyarakat Eropa di masa lalu sempat menolak keras bilangan
+          negatif dan menyebutnya sebagai angka fiktif yang tidak masuk akal!
+          Barulah pada abad ke-17, penemuan
+          <strong>Garis Bilangan</strong> berhasil membuktikan bahwa angka di
+          bawah nol itu nyata dan sangat penting.
+        </p>
+        <p>
+          Kini, tanpa bilangan negatif, kita tidak akan bisa mengukur suhu beku,
+          melihat kedalaman laut, atau merancang teknologi modern!
+        </p>
+      </div>
+
+      <!-- QUESTION & ANSWER -->
+      <div class="qa-card fade-on-scroll">
+        <div class="qa-bubble question">
+          <h3>
+            Q: Pernah kepikiran nggak, kenapa sih dinamakan bilangan "bulat"?
+          </h3>
+        </div>
+        <div class="qa-bubble answer">
+          <h3>A: Sederhananya...</h3>
+          <p>
+            Bilangan bulat adalah angka yang nilainya utuh. Artinya, angkanya
+            tidak terpotong seperti pecahan (contoh: 1/2 atau 3/4) dan tidak
+            pakai koma-koma seperti desimal (contoh: 0,5 atau 2,5).
+          </p>
+        </div>
+      </div>
+
+      <!-- PENGERTIAN -->
+      <div class="card fade-on-scroll" style="border-color: #aee1e1">
+        <h2 class="section-title text-cyan">Pengertian Bilangan Bulat</h2>
+
+        <p>
+          Sesuai dengan namanya, bilangan bulat itu ibarat keluarga besar angka
+          yang nilainya benar-benar utuh atau "bulat" artinya nggak ada pecahan
+          dan nggak pakai koma-komaan.
+        </p>
+        <p>
+          Nah, di dunia matematika, keluarga besar ini punya lambang resmi,
+          yaitu huruf <strong>Z</strong>. Kamu mungkin penasaran, kenapa harus
+          huruf Z dan bukan B (Bilangan)? Ternyata, lambang ini diambil dari
+          bahasa Jerman, lho! Yaitu dari kata <em>Zahlen</em> yang artinya
+          "bilangan". Keren, kan?
+        </p>
+      </div>
+
+      <!-- JENIS-JENIS -->
+      <div class="card fade-on-scroll" style="border-color: #ffdf6b">
+        <h2 class="section-title text-yellow">Jenis-Jenis Bilangan Bulat</h2>
+
+        <div class="type-box">
+          <h3>1. Bilangan Cacah</h3>
+          <p>
+            Bilangan cacah adalah himpunan bilangan yang terdiri dari bilangan
+            nol dan bilangan bulat positif. Isinya positif semua. Lambangnya
+            <strong>W</strong> (<em>Whole Numbers</em>). Contoh: 0, 1, 2, 3, 4,
+            5, ... dst.
+          </p>
+        </div>
+
+        <div class="type-box">
+          <h3>2. Bilangan Nol</h3>
+          <p>
+            Bilangan nol adalah bilangan yang berarti kosong. Hanya terdiri dari
+            satu bilangan, yaitu <strong>0</strong> (nol).
+          </p>
+        </div>
+
+        <div class="type-box">
+          <h3>3. Bilangan Bulat Positif</h3>
+          <p>
+            Atau bisa disebut bilangan asli, adalah himpunan bilangan bulat yang
+            bernilai positif. Lambangnya <strong>N</strong> (<em
+              >Natural Numbers</em
+            >). Contoh: 1, 2, 3, 4, 5, ... dst.
+          </p>
+        </div>
+
+        <div class="type-box">
+          <h3>4. Bilangan Bulat Negatif</h3>
+          <p>
+            Himpunan bilangan bulat yang bernilai negatif. Kebalikan dari
+            bilangan asli. Contoh: ..., -5, -4, -3, -2, -1.
+          </p>
+        </div>
+
+        <!-- CSS Number Line Visual -->
+        <div class="number-line-container">
+          <h4>Pembagian Bilangan Bulat pada Garis Bilangan</h4>
+          <div class="number-line-wrapper">
+            <div class="number-line">
+              <div class="line"></div>
+              <div class="points">
+                <div class="point neg"><span class="label">-5</span></div>
+                <div class="point neg"><span class="label">-4</span></div>
+                <div class="point neg"><span class="label">-3</span></div>
+                <div class="point neg"><span class="label">-2</span></div>
+                <div class="point neg"><span class="label">-1</span></div>
+                <div class="point zero"><span class="label">0</span></div>
+                <div class="point pos"><span class="label">1</span></div>
+                <div class="point pos"><span class="label">2</span></div>
+                <div class="point pos"><span class="label">3</span></div>
+                <div class="point pos"><span class="label">4</span></div>
+                <div class="point pos"><span class="label">5</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="legends">
+            <div class="legend-item">
+              <span class="dot" style="background: #ff6b6b"></span> Negatif
+            </div>
+            <div class="legend-item">
+              <span class="dot" style="background: #2c3e50"></span> Nol
+            </div>
+            <div class="legend-item">
+              <span class="dot" style="background: #4ecdc4"></span> Positif
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MEMBANDINGKAN & MENGURUTKAN -->
+      <div class="card fade-on-scroll">
+        <h2 class="section-title">Cara Membandingkan & Mengurutkan</h2>
+        <p>
+          Membandingkan bilangan bulat berarti menentukan apakah suatu bilangan
+          bulat nilainya lebih besar, lebih kecil, atau sama dengan bilangan
+          bulat lain.
+        </p>
+        <ul class="math-list">
+          <li>
+            Jika <strong>a</strong> lebih besar dari <strong>b</strong>, ditulis
+            <strong>a > b</strong>
+          </li>
+          <li>
+            Jika <strong>a</strong> lebih kecil dari <strong>b</strong>, ditulis
+            <strong>a < b</strong>
+          </li>
+          <li>
+            Jika <strong>a</strong> sama dengan <strong>b</strong>, ditulis
+            <strong>a = b</strong>
+          </li>
+        </ul>
+        <p>
+          Mengurutkan bilangan bulat berarti menuliskan bilangan secara urut.
+          Pada garis bilangan:
+        </p>
+        <div class="direction-box">
+          <div class="dir-left">
+            <span class="bounce-left">⬅️</span> Semakin ke kiri, semakin kecil
+          </div>
+          <div class="dir-right">
+            Semakin ke kanan, semakin besar <span class="bounce-right">➡️</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MINI GAME -->
+      <div class="card game-card fade-on-scroll" id="game-section">
+        <h2 class="title-bubbly game-title pulse-anim">AYO MEMBANDINGKAN!</h2>
+        <p
+          style="
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+          "
+        >
+          Pilih tanda yang tepat untuk melengkapi perbandingan di bawah ini:
+        </p>
+
+        <div class="game-board">
+          <div class="number-box" id="num1">?</div>
+          <div class="operator-box">
+            <button class="op-btn" onclick="checkAnswer('<')">&lt;</button>
+            <button class="op-btn" onclick="checkAnswer('=')">=</button>
+            <button class="op-btn" onclick="checkAnswer('>')">&gt;</button>
+          </div>
+          <div class="number-box" id="num2">?</div>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+
+        <div class="action-center">
+          <button class="refresh-btn" onclick="generateNumbers()">
+            Coba Lagi
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="BilBul.js"></script>
+  </body>
+</html>

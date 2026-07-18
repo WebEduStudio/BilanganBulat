@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Cepat - Bilangan Bulat</title>
+    <link rel="stylesheet" href="LatCep.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Latar belakang animasi gelembung dinamis -->
+    <ul class="bg-bubbles">
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+      <li></li>
+    </ul>
+
+    <!-- Layar Utama -->
+    <div id="start-screen" class="screen active">
+      <div class="title-container">
+        <h1 class="title-latihan">LATIHAN</h1>
+        <h1 class="title-cepat">CEPAT</h1>
+      </div>
+      <button id="play-btn" class="play-btn" onclick="startGame()">
+        <div class="play-icon"></div>
+      </button>
+      <h2 class="play-text">PLAY</h2>
+    </div>
+
+    <!-- Layar Permainan -->
+    <div id="game-screen" class="screen">
+      <div class="game-container" id="game-box">
+        <div class="header">
+          <div class="timer-box" id="timer-container">
+            <span class="timer-icon">⏱️</span> <span id="time-left">20</span>s
+          </div>
+        </div>
+
+        <div class="question-box" id="question-box">
+          <span id="question"></span>
+        </div>
+
+        <!-- Diubah menjadi Pilihan Ganda Grid 2x2 -->
+        <div class="options-grid" id="options-container">
+          <button class="option-btn" onclick="checkAnswer(this)"></button>
+          <button class="option-btn" onclick="checkAnswer(this)"></button>
+          <button class="option-btn" onclick="checkAnswer(this)"></button>
+          <button class="option-btn" onclick="checkAnswer(this)"></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Layar Hasil -->
+    <div id="result-screen" class="screen">
+      <div class="result-box" id="result-box">
+        <div class="emoji-result" id="emoji-result"></div>
+        <h2 id="result-title"></h2>
+        <p id="result-message"></p>
+        <p id="correct-answer-display"></p>
+        <button id="retry-btn" onclick="resetGame()">
+          Coba Lagi <span class="spin-icon"></span>
+        </button>
+      </div>
+    </div>
+
+    <script src="LatCep.js"></script>
+  </body>
+</html>

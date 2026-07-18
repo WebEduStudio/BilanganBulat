@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Fredoka One', cursive;
+}
+
+body {
+    background-color: #a8e6cf; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.bg-bubbles { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; }
+.bg-bubbles li {
+    position: absolute; list-style: none; display: block; width: 40px; height: 40px;
+    background-color: rgba(255, 255, 255, 0.3); bottom: -160px;
+    animation: square 25s infinite linear; border-radius: 50%;
+}
+.bg-bubbles li:nth-child(1) { left: 10%; width: 80px; height: 80px; animation-delay: 0s; }
+.bg-bubbles li:nth-child(2) { left: 20%; width: 40px; height: 40px; animation-delay: 2s; animation-duration: 17s; }
+.bg-bubbles li:nth-child(3) { left: 25%; width: 50px; height: 50px; animation-delay: 4s; }
+.bg-bubbles li:nth-child(4) { left: 40%; width: 60px; height: 60px; animation-duration: 22s; }
+.bg-bubbles li:nth-child(5) { left: 70%; width: 90px; height: 90px; }
+@keyframes square {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-1000px) rotate(600deg); opacity: 0; }
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    z-index: 10;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.5s ease-out;
+}
+
+.container.active {
+    opacity: 1;
+    transform: scale(1);
+    animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes bounceIn {
+    0% { opacity: 0; transform: scale(0.3); }
+    50% { opacity: 1; transform: scale(1.05); }
+    70% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
+
+/* PERBAIKAN: Menambahkan flexbox agar teks selalu terpusat sempurna */
+.title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 50px;
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(-2deg); }
+    50% { transform: translateY(-12px) rotate(0deg); }
+    100% { transform: translateY(0px) rotate(-2deg); }
+}
+
+.title-top, .title-bottom {
+    font-size: clamp(4rem, 12vw, 6.5rem);
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 0.85;
+    text-shadow: 
+        -5px -5px 0 #2b394a, 5px -5px 0 #2b394a,
+        -5px 5px 0 #2b394a, 5px 5px 0 #2b394a,
+        0 10px 0 #2b394a;
+    text-align: center;
+}
+/* PERBAIKAN: Menghapus translateX agar tidak miring ke kiri di layar kecil */
+.title-top { color: #ff8ca3; transform: translateY(12px) rotate(-4deg); z-index: 1; position: relative; }
+.title-bottom { color: #ffffff; z-index: 2; position: relative; }
+
+.play-btn {
+    width: 130px;
+    height: 130px;
+    background: radial-gradient(circle at 30% 30%, #ffffff, #ffb6c1);
+    border: 5px solid #992341;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 10px 0 #992341;
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: pulse 2s infinite;
+}
+.play-btn:hover { transform: scale(1.1) translateY(-5px); box-shadow: 0 15px 0 #992341; }
+.play-btn:active { transform: scale(0.95) translateY(5px); box-shadow: 0 0 0 #992341; animation: none; }
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 10px 0 #992341; }
+    50% { transform: scale(1.05); box-shadow: 0 12px 15px rgba(153, 35, 65, 0.5), 0 10px 0 #992341; }
+    100% { transform: scale(1); box-shadow: 0 10px 0 #992341; }
+}
+
+.play-icon {
+    width: 0; height: 0;
+    border-top: 25px solid transparent;
+    border-bottom: 25px solid transparent;
+    border-left: 35px solid #992341;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+@media (max-width: 500px) {
+    .play-btn { width: 100px; height: 100px; }
+    .play-icon { border-top: 18px solid transparent; border-bottom: 18px solid transparent; border-left: 28px solid #992341; }
+}
